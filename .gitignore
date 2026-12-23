@@ -1,0 +1,14 @@
+# Data is downloaded, never committed (see scripts/download_data.sh)
+data/
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large model files
+*.joblib
+*.pt
+*.safetensors

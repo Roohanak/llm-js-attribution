@@ -1,0 +1,91 @@
+classes,variant,split,classifier,accuracy,paper_accuracy,precision,f1,train_seconds
+gpt5,js_original,random,KNN,71.88,71.32,72.03,71.72,0.0
+gpt5,js_original,random,Logistic Regression,80.72,80.4,80.8,80.72,0.7
+gpt5,js_original,random,Linear SVM,83.56,82.64,83.61,83.56,0.5
+gpt5,js_original,random,Random Forest,85.88,86.24,85.95,85.88,1.4
+gpt5,js_original,random,XGBoost,89.12,88.72,89.18,89.13,32.2
+gpt5,js_original,task,KNN,46.92,71.32,47.22,46.81,0.0
+gpt5,js_original,task,Logistic Regression,73.62,80.4,73.57,73.43,0.9
+gpt5,js_original,task,Linear SVM,75.29,82.64,75.36,75.16,0.4
+gpt5,js_original,task,Random Forest,79.11,86.24,79.22,79.14,1.4
+gpt5,js_original,task,XGBoost,81.89,88.72,81.96,81.92,28.0
+gpt5,terser_mangled,random,KNN,68.72,67.84,68.76,68.36,0.0
+gpt5,terser_mangled,random,Logistic Regression,76.48,76.88,76.46,76.44,1.1
+gpt5,terser_mangled,random,Linear SVM,78.52,79.08,78.43,78.42,0.4
+gpt5,terser_mangled,random,Random Forest,83.92,83.04,84.04,83.91,1.3
+gpt5,terser_mangled,random,XGBoost,86.36,86.48,86.43,86.38,30.3
+gpt5,terser_mangled,task,KNN,46.44,67.84,47.1,45.36,0.0
+gpt5,terser_mangled,task,Logistic Regression,69.08,76.88,69.16,68.82,0.9
+gpt5,terser_mangled,task,Linear SVM,70.04,79.08,70.3,69.79,0.4
+gpt5,terser_mangled,task,Random Forest,76.2,83.04,76.19,76.11,1.2
+gpt5,terser_mangled,task,XGBoost,77.32,86.48,77.34,77.26,31.2
+gpt5,js_deobfuscated,random,KNN,70.72,70.28,70.59,70.51,0.0
+gpt5,js_deobfuscated,random,Logistic Regression,77.52,77.76,77.51,77.49,0.9
+gpt5,js_deobfuscated,random,Linear SVM,78.8,78.64,78.75,78.73,0.4
+gpt5,js_deobfuscated,random,Random Forest,84.08,83.44,84.17,84.06,1.3
+gpt5,js_deobfuscated,random,XGBoost,87.16,86.48,87.16,87.14,30.3
+gpt5,js_deobfuscated,task,KNN,48.63,70.28,48.37,47.73,0.0
+gpt5,js_deobfuscated,task,Logistic Regression,70.59,77.76,70.59,70.34,0.8
+gpt5,js_deobfuscated,task,Linear SVM,70.99,78.64,71.31,70.79,0.3
+gpt5,js_deobfuscated,task,Random Forest,76.36,83.44,76.37,76.27,1.2
+gpt5,js_deobfuscated,task,XGBoost,77.56,86.48,77.69,77.5,30.2
+ten,js_original,random,KNN,61.21,60.74,61.94,60.68,0.0
+ten,js_original,random,Logistic Regression,71.5,73.82,70.87,70.97,0.8
+ten,js_original,random,Linear SVM,76.42,76.44,75.9,75.88,0.7
+ten,js_original,random,Random Forest,81.59,81.2,81.8,81.16,1.3
+ten,js_original,random,XGBoost,84.15,86.6,84.01,83.94,44.9
+ten,js_original,task,KNN,36.42,60.74,35.96,35.23,0.0
+ten,js_original,task,Logistic Regression,60.83,73.82,60.78,60.42,2.9
+ten,js_original,task,Linear SVM,64.43,76.44,64.47,64.18,0.7
+ten,js_original,task,Random Forest,74.2,81.2,74.28,73.76,1.3
+ten,js_original,task,XGBoost,75.28,86.6,75.4,75.16,45.3
+ten,terser_mangled,random,KNN,58.13,57.74,59.38,57.25,0.0
+ten,terser_mangled,random,Logistic Regression,68.49,71.6,68.08,68.03,1.2
+ten,terser_mangled,random,Linear SVM,73.02,74.78,72.6,72.56,0.7
+ten,terser_mangled,random,Random Forest,77.3,79.72,78.17,76.71,1.4
+ten,terser_mangled,random,XGBoost,82.19,84.8,82.31,82.02,45.5
+ten,terser_mangled,task,KNN,35.88,57.74,36.09,34.12,0.0
+ten,terser_mangled,task,Logistic Regression,60.83,71.6,61.02,60.3,1.2
+ten,terser_mangled,task,Linear SVM,63.39,74.78,63.3,62.6,0.6
+ten,terser_mangled,task,Random Forest,69.08,79.72,69.48,68.32,1.3
+ten,terser_mangled,task,XGBoost,72.88,84.8,73.02,72.72,45.7
+ten,js_deobfuscated,random,KNN,59.77,60.4,60.94,59.02,0.0
+ten,js_deobfuscated,random,Logistic Regression,69.26,71.4,68.77,68.75,1.0
+ten,js_deobfuscated,random,Linear SVM,72.1,73.56,71.53,71.58,0.6
+ten,js_deobfuscated,random,Random Forest,78.82,79.22,79.77,78.4,1.3
+ten,js_deobfuscated,random,XGBoost,82.07,83.16,82.12,81.93,45.3
+ten,js_deobfuscated,task,KNN,38.24,60.4,36.85,36.66,0.0
+ten,js_deobfuscated,task,Logistic Regression,61.41,71.4,61.58,60.89,1.0
+ten,js_deobfuscated,task,Linear SVM,61.57,73.56,62.08,61.07,0.5
+ten,js_deobfuscated,task,Random Forest,69.51,79.22,69.73,68.8,1.3
+ten,js_deobfuscated,task,XGBoost,71.45,83.16,71.55,71.27,45.7
+twenty,js_original,random,KNN,48.03,48.03,48.96,45.93,0.0
+twenty,js_original,random,Logistic Regression,52.82,56.43,51.53,51.61,1.3
+twenty,js_original,random,Linear SVM,59.79,58.97,58.31,58.47,1.1
+twenty,js_original,random,Random Forest,67.37,68.25,67.1,66.38,1.5
+twenty,js_original,random,XGBoost,69.11,75.78,68.69,68.58,80.8
+twenty,js_original,task,KNN,13.75,48.03,14.88,12.8,0.0
+twenty,js_original,task,Logistic Regression,38.22,56.43,38.75,37.09,1.1
+twenty,js_original,task,Linear SVM,41.54,58.97,42.22,40.59,0.9
+twenty,js_original,task,Random Forest,52.39,68.25,54.15,50.6,1.5
+twenty,js_original,task,XGBoost,51.74,75.78,53.18,51.13,76.3
+twenty,terser_mangled,random,KNN,44.47,45.39,45.32,42.52,0.0
+twenty,terser_mangled,random,Logistic Regression,47.71,53.68,46.63,46.58,1.0
+twenty,terser_mangled,random,Linear SVM,57.19,55.77,56.02,55.88,1.1
+twenty,terser_mangled,random,Random Forest,66.11,66.93,66.08,65.06,1.5
+twenty,terser_mangled,random,XGBoost,68.79,73.29,68.69,68.21,80.9
+twenty,terser_mangled,task,KNN,16.8,45.39,17.48,15.09,0.0
+twenty,terser_mangled,task,Logistic Regression,36.73,53.68,35.46,35.0,1.0
+twenty,terser_mangled,task,Linear SVM,40.44,55.77,39.21,38.9,0.9
+twenty,terser_mangled,task,Random Forest,49.18,66.93,51.45,47.92,1.5
+twenty,terser_mangled,task,XGBoost,50.44,73.29,52.75,50.24,75.6
+twenty,js_deobfuscated,random,KNN,47.43,47.63,47.71,45.37,0.0
+twenty,js_deobfuscated,random,Logistic Regression,50.34,53.43,49.14,49.09,1.1
+twenty,js_deobfuscated,random,Linear SVM,57.03,54.76,55.81,55.97,1.0
+twenty,js_deobfuscated,random,Random Forest,65.83,66.35,65.8,64.52,1.5
+twenty,js_deobfuscated,random,XGBoost,68.06,72.98,67.97,67.5,83.2
+twenty,js_deobfuscated,task,KNN,17.11,47.63,16.96,15.81,0.0
+twenty,js_deobfuscated,task,Logistic Regression,38.64,53.43,37.9,37.11,1.8
+twenty,js_deobfuscated,task,Linear SVM,39.4,54.76,38.4,38.11,0.8
+twenty,js_deobfuscated,task,Random Forest,49.6,66.35,51.27,48.01,1.4
+twenty,js_deobfuscated,task,XGBoost,49.37,72.98,50.66,48.95,77.4

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jsattr"
+version = "0.1.0"
+description = "Reproduction of 'The Hidden DNA of LLM-Generated JavaScript' (LLM authorship attribution)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "xgboost",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
