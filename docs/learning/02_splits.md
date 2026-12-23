@@ -41,5 +41,5 @@ For your own research, always report the split-by-task number. It is the honest 
 ## Check yourself
 
 1. Why does `subsample_by_task` keep whole tasks instead of random programs?
-2. In your HTML research, what would be the equivalent of a "task"? (The design brief or prompt.) What else could leak? (Same template, same reference site...)
+2. What sources of overlap besides the prompt could make the test programs too similar to training programs?
 3. Why does KNN suffer more than XGBoost from removing leakage?

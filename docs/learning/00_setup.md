@@ -14,7 +14,7 @@ results/         small outputs worth committing: CSV tables, figures
 data/            downloaded and generated data: NEVER committed (see .gitignore)
 ```
 
-Keeping logic in `src/` and thin `scripts/` on top means you can later reuse the same code in a notebook or for your HTML research.
+Keeping logic in `src/` and thin `scripts/` on top means you can later reuse the same code in a notebook.
 
 **Why data stays out of git.** The dataset is ~900 MB and belongs to its authors. Instead you commit a script (`scripts/download_data.sh`) that fetches it. Anyone can reproduce your work; your repo stays small.
 

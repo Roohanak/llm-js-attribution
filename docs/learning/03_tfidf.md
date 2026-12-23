@@ -41,4 +41,4 @@ print([(vec.get_feature_names_out()[i], round(row[i], 3)) for i in top])
 
 1. Which of these would TF-IDF with this token pattern capture: 2-space vs 4-space indent, `let` vs `const`, `=>` vs `function`, JSDoc comments?
 2. Why does mangling (renaming variables to `a`, `b`) hurt TF-IDF features?
-3. Your research has HTML/CSS/JS. What tokens would you want for CSS? (`flex`, `grid`, `rem`, `px`, class-naming styles like `btn-primary` vs `button--primary`...)
+3. Which JavaScript patterns could character n-grams capture that word tokens miss?

@@ -41,6 +41,6 @@ The [learning guide](docs/learning/README.md) walks through data preparation, sp
 
 ## Scope and credits
 
-The transformer runs and the separate validation experiment are pending. The authors provide [BERT and CodeT5 training notebooks](https://github.com/LLM-NodeJS-dataset/LLM-NodeJS-dataset#google-colab-script-for-research-reproducibility). Open-set rejection and HTML/CSS/JavaScript attribution are research extensions.
+The transformer runs and the separate validation experiment are pending. The authors provide [BERT and CodeT5 training notebooks](https://github.com/LLM-NodeJS-dataset/LLM-NodeJS-dataset#google-colab-script-for-research-reproducibility).
 
 The original study and dataset are credited to Tihanyi and coauthors. The reproduction scripts and learning guide were developed with Claude and Codex. Downloaded data and the local Python environment are excluded from Git.

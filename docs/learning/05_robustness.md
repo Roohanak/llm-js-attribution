@@ -36,7 +36,7 @@ Read `results/baselines_table.md`. What we found (XGBoost, accuracy %):
 
 1. List three tokens that survive mangling and three that don't.
 2. Why might obfuscated code be *hard for transformers* specifically? (Hint: length vs the 512-token window.)
-3. For HTML/CSS: what is the equivalent of minification? (Removing whitespace, shortening class names with tools like CSS Modules, inlining styles.) Which of your planned features would survive?
+3. Which JavaScript features would survive minification or identifier renaming?
 
 ## Try next (your own extension)
 
